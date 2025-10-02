@@ -1,0 +1,7 @@
+peenv
+Dockerfile
+.dockerignore
+.gitignore
+.git
+training.ipynb
+data.csv
